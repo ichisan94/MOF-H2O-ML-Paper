@@ -1,0 +1,7 @@
+fold 1 epochs 44
+fold 2 epochs 76
+fold 3 epochs 78
+fold 4 epochs 62
+fold 5 epochs 38
+fold 6 epochs 65
+Verified 29 pooled and test evaluations, 107 paired refits and 23 matched comparisons.

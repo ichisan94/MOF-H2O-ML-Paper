@@ -1,0 +1,33 @@
+Water affinity screening of metal–organic frameworks at 298 K
+Edgar Clyde R. Lopez
+
+Extract the entire ZIP. The complete matched dataset and descriptors are in 06_Data. No additional archive is needed. MANIFEST.csv lists files, byte counts and corresponding paths in the working directory. It excludes itself and SHA256SUMS.txt. The archive excludes manuscripts, trained estimators and model weights.
+
+01_Results          Primary top-21 lists, rankings, paired comparisons and cumulative recovery
+02_Figures          Graphical abstract, 8 main figures, 38 supplementary figures, H₂O parity atlas and figure index
+03_Benchmark        Registry of 29 configurations, scores, intervals and matched predictions
+04_Analysis_Files   Python source, dependency versions, methods and verification logs
+05_Analysis         Descriptor analysis, calibration, uncertainty and statistical summaries
+06_Data             Matched data, feature matrix, identifiers, targets, splits and groups
+07_Sensitivity      Repeated fits, controls, tie orderings and resampling
+08_Engineering      Screening budgets, costs, thresholds and shortlist coverage
+09_Scenarios        Chemical exclusions, topology, chronological tests and metal transfer
+
+Quick verification with Python 3.12
+Run the following commands from the extracted directory.
+
+    python setup_workspace.py
+    cd workspace
+    python check_release.py
+
+The setup script verifies SHA-256 checksums before restoring the original relative paths. It leaves the numbered folders unchanged. For verification alone use python setup_workspace.py --verify-only. Use --output followed by a new directory name for another copy.
+
+Reproduction
+From workspace, install dependencies in an isolated environment with python -m pip install -r requirements.txt. Read README.md there for the original run sequence, sources and limitations. All paths in that guide refer to workspace. To check the four screening budgets, run python ties.py. To regenerate the figures from archived results, run python figures.py, python family.py and python diagnostics.py in sequence. A full refit may take substantial time. The archived predictions allow analysis without refitting.
+
+The shortlist files, model registry and combined ID table are convenience exports from the archived predictions and benchmark. Stored simulation values require independent physical verification. Check provider terms before public redistribution.
+
+H₂O parity atlas (Section S19, Figures S16 to S38)
+Run python parity_atlas.py from workspace to regenerate 23 PNG files and a plot-only PDF from predictions.csv. The supplied PDF reproduces the pages of the supplement with the original typeset captions. The script writes a compact caption for each regenerated PDF page. No refitting is required.
+Each figure compares pooled out-of-fold validation (1,726 rows) and held-out test predictions (416 rows) for one regressor. Both axes use the base-ten logarithm of the water Henry coefficient expressed in mmol g⁻¹ Pa⁻¹ at 298 K. Dashed lines show equality. Color encodes the count per hexagon on a logarithmic scale.
+parity_reference.csv holds the rounded values from Tables S14 and S15. The script checks R², RMSE and MAE to three decimal places and exports the unrounded results to parity_metrics.csv. The six direct classifiers predict class probabilities and are excluded from the regression atlas.
