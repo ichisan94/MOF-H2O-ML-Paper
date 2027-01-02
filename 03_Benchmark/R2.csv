@@ -1,0 +1,95 @@
+Stage,Model,Evaluation,N,R2
+Benchmark,CatBoost,Pooled validation,1726,0.48699081086374585
+Benchmark,CatBoost,Held-out test,416,0.46444375557702433
+Benchmark,XGB,Pooled validation,1726,0.4604516745148426
+Benchmark,XGB,Held-out test,416,0.40657178427597906
+Benchmark,DART,Pooled validation,1726,0.45813864868760457
+Benchmark,DART,Held-out test,416,0.41075663082613845
+Benchmark,ETsearch,Pooled validation,1726,0.43506298467785554
+Benchmark,ETsearch,Held-out test,416,0.45480955726907546
+Benchmark,MLP,Pooled validation,1726,0.42759746174246915
+Benchmark,MLP,Held-out test,416,0.45969726066277883
+Benchmark,SVRsearch,Pooled validation,1726,0.427216864688273
+Benchmark,SVRsearch,Held-out test,416,0.38770302445571325
+Benchmark,NGB,Pooled validation,1726,0.4234494876457652
+Benchmark,NGB,Held-out test,416,0.37844259527609203
+Benchmark,LSBoost,Pooled validation,1726,0.42057101616625037
+Benchmark,LSBoost,Held-out test,416,0.41751534401261114
+Benchmark,ET,Pooled validation,1726,0.41425654658324895
+Benchmark,ET,Held-out test,416,0.416186574515792
+Benchmark,LGBM,Pooled validation,1726,0.408715725389584
+Benchmark,LGBM,Held-out test,416,0.37535412815335356
+Benchmark,Boosted63,Pooled validation,1726,0.40346757491817076
+Benchmark,Boosted63,Held-out test,416,0.35487072008170073
+Benchmark,Lasso,Pooled validation,1726,0.39495883477205107
+Benchmark,Lasso,Held-out test,416,0.38131561810965653
+Benchmark,ElasticNet,Pooled validation,1726,0.3912616725488909
+Benchmark,ElasticNet,Held-out test,416,0.38210067841633233
+Benchmark,GOSS,Pooled validation,1726,0.3885199217552764
+Benchmark,GOSS,Held-out test,416,0.34261035562581976
+Benchmark,Huber,Pooled validation,1726,0.3857272058366772
+Benchmark,Huber,Held-out test,416,0.3580469297071822
+Benchmark,Ridge,Pooled validation,1726,0.3843107417609407
+Benchmark,Ridge,Held-out test,416,0.3813219061856157
+Benchmark,OLS,Pooled validation,1726,0.38370258425822923
+Benchmark,OLS,Held-out test,416,0.3812216254565176
+Benchmark,SVR,Pooled validation,1726,0.3772144799354652
+Benchmark,SVR,Held-out test,416,0.3657146515591376
+Benchmark,RFF,Pooled validation,1726,0.35854234289215536
+Benchmark,RFF,Held-out test,416,0.4166697128503013
+Benchmark,SGB,Pooled validation,1726,0.34271995582661463
+Benchmark,SGB,Held-out test,416,0.39553466507601753
+Benchmark,PairBoost,Pooled validation,1726,0.31579723008789684
+Benchmark,PairBoost,Held-out test,416,0.3423994075632778
+Benchmark,GP,Pooled validation,1726,0.1915680107839709
+Benchmark,GP,Held-out test,416,0.29773657823455923
+Benchmark,Tree,Pooled validation,1726,0.13092382142172443
+Benchmark,Tree,Held-out test,416,0.16480132767823485
+Refinement,Expanded_stack,Source,1726,0.6246015900099082
+Refinement,Fixed_average,Source,1726,0.6239871290962264
+Refinement,Residual_CB,Source,1726,0.6225278350883685
+Refinement,Specialist_stack,Source,1726,0.62185699283168
+Refinement,Nested_stack,Source,1726,0.6195243349732082
+Refinement,Tuned_stack,Source,1726,0.614613805461032
+Refinement,Residual_ridge,Source,1726,0.6056566154099264
+Refinement,KRR,Source,1726,0.6014511910114341
+Refinement,SVR,Source,1726,0.5995552239712659
+Refinement,Tuned_selection,Source,1726,0.5893484519873275
+Refinement,ET,Source,1726,0.5885762030863346
+Refinement,DNN,Source,1726,0.5844107484241218
+Refinement,Multitask_MLP,Source,1726,0.5805890436146305
+Refinement,CatBoost,Source,1726,0.5757881545202868
+Refinement,CB_chem7,Source,1726,0.5757596099693798
+Refinement,Additive_kernel,Source,1726,0.5724078001478834
+Refinement,XGB,Source,1726,0.5723204257320873
+Refinement,Quantile_mean,Source,1726,0.5705779943015623
+Refinement,Tail_weighted,Source,1726,0.561683480144805
+Refinement,LGBM,Source,1726,0.5609783045031482
+Refinement,Soft_experts,Source,1726,0.5446042454101787
+Refinement,RF,Source,1726,0.5345903846794562
+Refinement,Ordinal_mean,Source,1726,0.4871263921455114
+Refinement,Original_CatBoost,Source,1726,0.4869908108637459
+Refinement,Residual_CB,Component,1726,0.6423573889686744
+Refinement,Fixed_average,Component,1726,0.6382773978579883
+Refinement,Residual_ridge,Component,1726,0.632969233268474
+Refinement,Nested_stack,Component,1726,0.6287392652442444
+Refinement,Specialist_stack,Component,1726,0.6266336251942449
+Refinement,Expanded_stack,Component,1726,0.6228543830042633
+Refinement,Tuned_stack,Component,1726,0.6130296556654777
+Refinement,KRR,Component,1726,0.6067952156105301
+Refinement,ET,Component,1726,0.6036457836640903
+Refinement,SVR,Component,1726,0.5964000585346874
+Refinement,CatBoost,Component,1726,0.5895948516706624
+Refinement,Tuned_selection,Component,1726,0.5869159128424752
+Refinement,CB_chem7,Component,1726,0.583843302021359
+Refinement,Additive_kernel,Component,1726,0.5823709400463803
+Refinement,Multitask_MLP,Component,1726,0.5813506464175859
+Refinement,Tail_weighted,Component,1726,0.5774332912638964
+Refinement,Quantile_mean,Component,1726,0.5722091144746377
+Refinement,XGB,Component,1726,0.5671829951260918
+Refinement,LGBM,Component,1726,0.5548010034635114
+Refinement,RF,Component,1726,0.5434271516013707
+Refinement,Soft_experts,Component,1726,0.5375860266457503
+Refinement,DNN,Component,1726,0.5172145679566108
+Refinement,Ordinal_mean,Component,1726,0.4822883010801897
+Refinement,Original_CatBoost,Component,1726,0.4783111015404578

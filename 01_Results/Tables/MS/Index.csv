@@ -1,0 +1,8 @@
+File,Caption
+Table_01.csv,Table 1. Composition of the common evaluation population.
+Table_02.csv,Table 2. Strong-binder retrieval with different learning targets.
+Table_03.csv,Table 3. Sensitivity to annotation and population definitions.
+Table_04.csv,Table 4. Strong-binder recall by training population and target.
+Table_05.csv,Table 5. Equal-size list recovery at both ends of the test distribution.
+Table_06.csv,Table 6. Recorded topology holdouts after removing groups shared with evaluation records.
+Table_07.csv,"Table 7. Pooled development results for 1,726 frameworks and 87 nominations."

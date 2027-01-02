@@ -1,0 +1,19 @@
+Input,Mean,SD
+Block geometry,0.174,0.020
+Block metals,0.107,0.018
+Block fragments,0.046,0.010
+OMS,0.103,0.013
+Zn,0.028,0.006
+Frag. N,0.017,0.004
+Frag. O,0.014,0.004
+Cu,0.012,0.006
+ASA (vol.),0.011,0.004
+ASA (mass),0.009,0.004
+Void fraction,0.005,0.003
+NASA (vol.),0.004,0.001
+Mg,0.004,0.002
+Frag. P,0.004,0.001
+PLD,0.004,0.002
+LCD,0.004,0.004
+AV (mass),0.003,0.003
+Eu,0.003,0.001

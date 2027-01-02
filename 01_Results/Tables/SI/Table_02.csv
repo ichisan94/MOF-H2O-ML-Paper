@@ -1,0 +1,4 @@
+Partition,Single,Multiple,Mixed,Mixed rows,Max. size
+All,1240,215,30,151,44
+Training,988,176,23,134,28
+Test,252,39,7,17,44

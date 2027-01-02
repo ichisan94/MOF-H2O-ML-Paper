@@ -1,0 +1,6 @@
+Selection,Rows,Row calibration,Group calibration
+All test records,416,371 (89.2%),388 (93.3%)
+Primary regression,21,10 (47.6%),11 (52.4%)
+Upper-tail classifier,21,11 (52.4%),12 (57.1%)
+Hydrophilicity classifier,21,17 (81.0%),19 (90.5%)
+Interval model’s own ranking,21,10 (47.6%),13 (61.9%)

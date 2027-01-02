@@ -1,0 +1,11 @@
+Score,1%,2%,5%,10%
+Regression,0.400,0.528,0.600,0.570
+Hydrophilicity,0.000,0.050,0.227,0.370
+Upper 5%,0.200,0.444,0.595,0.506
+Metal and OMS,0.000,0.477,0.600,0.524
+Weak regression,0.083,0.199,0.250,0.494
+Lower 5%,0.225,0.332,0.317,0.268
+Other regression,0.225,0.171,0.287,0.356
+Other hydrophilicity,0.083,0.250,0.278,0.356
+Other upper 5%,0.200,0.171,0.261,0.296
+Ln-first expectation,0.090,0.175,0.365,0.490

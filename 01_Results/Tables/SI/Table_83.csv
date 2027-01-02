@@ -1,0 +1,9 @@
+Population,Score,Minimum,Median,Maximum
+Lanthanides,Regression,0.000,0.333,0.667
+Lanthanides,Hydrophilicity,0.000,0.000,0.333
+Lanthanides,Upper 5%,0.000,0.000,0.500
+Lanthanides,Metal and OMS,0.000,0.000,1.000
+Other metals,Regression,0.176,0.287,0.500
+Other metals,Hydrophilicity,0.059,0.282,0.474
+Other metals,Upper 5%,0.059,0.193,0.421
+Other metals,Metal and OMS,0.053,0.114,0.300

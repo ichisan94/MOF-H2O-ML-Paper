@@ -1,0 +1,30 @@
+Model,CV high,CV low,Test high,Test low
+CatBoost,52,12,14,8
+XGB,51,20,10,10
+DART,49,17,9,9
+ETsearch,47,3,12,7
+MLP,56,5,11,7
+SVRsearch,50,26,9,7
+NGB,50,11,9,7
+LSBoost,47,23,10,9
+ET,52,4,10,6
+LGBM,48,16,12,5
+Boosted63,51,22,12,6
+Lasso,50,17,10,5
+ElasticNet,50,17,11,5
+GOSS,50,21,10,5
+Huber,48,17,9,4
+Ridge,48,17,11,5
+OLS,48,17,11,5
+SVR,42,3,10,7
+RFF,45,3,8,5
+SGB,40,19,12,5
+PairBoost,28,16,9,4
+GP,42,5,7,3
+Tree,16,14,2,7
+C ET,27,0,3,3
+C XGB,25,9,6,5
+C CatBoost,20,14,4,4
+C SVC,23,13,10,1
+C Logistic,37,17,5,4
+C LGBM,24,8,6,5

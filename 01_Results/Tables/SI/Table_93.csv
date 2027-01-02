@@ -1,0 +1,5 @@
+Procedure,Source R²,Component R²,RMSE,MAE,Hits
+Original CatBoost,0.4870,0.4783,1.5897,1.2228,52/87
+Chemistry CatBoost,0.5758,0.5838,1.4198,1.0648,61/87
+Four-model mean,0.6240,0.6383,1.3237,0.9826,63/87
+Expanded stack,0.6246,0.6229,1.3516,0.9986,61/87

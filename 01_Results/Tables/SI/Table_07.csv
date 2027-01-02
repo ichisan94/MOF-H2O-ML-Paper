@@ -1,0 +1,14 @@
+Model,Configuration
+OLS,Centered least squares on standardized inputs with intercept.
+Ridge,Standardized inputs and penalty of 1.
+Lasso,Absolute penalty coefficient 0.01.
+ElasticNet,Penalty 0.01 with equal mixing of the two penalties.
+Huber,"Standardized predictors, default transition 1.35, up to 1,500 solver iterations."
+RFF,"384 Gaussian random Fourier features, γ = 1/64, followed by ridge regression."
+GP,"Fixed Matérn kernel, ν = 1.5, length 8, diagonal 0.001 and normalized response."
+SVR,"Standardized inputs, radial basis function, C = 1, ε = 0.1 and scaled γ."
+SVRsearch,"Inner grid over C = 1, 10, 100, ε = 0.05, 0.2 and γ = scale, 0.003."
+MLP,"Two hidden layers (64, 32), ReLU, Adam and validation stopping. Validation stopped the five folds after 44, 76, 78, 62 and 38 epochs and the final fit after 65. A repeat with the epoch ceiling effectively removed reproduced all predictions."
+Tree,Square-root feature sampling and a minimum leaf fraction of 0.05.
+ET,"200 bootstrapped randomized trees, square-root feature sampling and minimum leaf size two."
+ETsearch,"45 randomized trees without bootstrap. Feature fractions 0.4 and 1.0, leaf sizes 1, 2 and 5."

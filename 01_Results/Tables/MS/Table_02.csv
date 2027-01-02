@@ -1,0 +1,6 @@
+Procedure,Target,Hits of 21,Median recall,Mean recall
+CatBoost,Continuous,14,0.600,0.604
+Extra Trees,y ≥ −3,3,0.268,0.278
+"CatBoost, d = 6",y ≥ −3,4,0.233,0.268
+"CatBoost, d = 9",y ≥ −3,3,0.227,0.228
+"CatBoost, d = 9",Upper 5%,12,0.595,0.588

@@ -1,0 +1,10 @@
+Procedure,Range,N,Bias,MAE,RMSE,Under,Share (%)
+Original CatBoost,y < −5,271,+1.3104,1.3116,1.7255,2,18.8
+Original CatBoost,−5 ≤ y < 0,1271,+0.2024,0.9470,1.1991,509,42.6
+Original CatBoost,y ≥ 0,184,-2.5603,2.6171,2.9990,175,38.6
+Initial stack,y < −5,271,+1.0896,1.1066,1.5126,27,19.5
+Initial stack,−5 ≤ y < 0,1271,+0.1524,0.8529,1.1101,551,49.2
+Initial stack,y ≥ 0,184,-1.6167,1.7986,2.3250,159,31.3
+Expanded stack,y < −5,271,+1.0800,1.0982,1.4765,31,18.8
+Expanded stack,−5 ≤ y < 0,1271,+0.0944,0.8412,1.0949,583,48.6
+Expanded stack,y ≥ 0,184,-1.6550,1.8449,2.3591,161,32.6

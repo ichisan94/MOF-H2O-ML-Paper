@@ -1,0 +1,4 @@
+Population,Fit,Test,Reg. R²,Reg. MAE,ET AUC,Reg. Hits,k
+Primary,1726,416,0.464,1.109,0.867,14,21
+Only Ln tested,1921,221,−1.116,3.475,0.605,1,12
+Ln removed,1543,378,0.405,0.933,0.858,5,19

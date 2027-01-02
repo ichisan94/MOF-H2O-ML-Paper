@@ -1,0 +1,12 @@
+Procedure,Construction,Role in the comparison
+Tail-weighted CatBoost,"Squared-error weights were 1.8 for y < −5, 2.2 for y ≥ 0 and 1 otherwise.",Candidate
+Soft mixture of experts,"A four-class CatBoost gate supplied probabilities for intervals separated at −5, −3 and 0. Extra Trees estimated conditional means within each interval.",Candidate
+Ordinal mean,The same probabilities weighted the training mean within each interval.,Candidate
+Quantile mean,"Five CatBoost predictions at quantiles 0.05, 0.20, 0.50, 0.80 and 0.95 were sorted and weighted by 0.125, 0.225, 0.30, 0.225 and 0.125.",Candidate
+Multitask network,"Three networks with layers of 96, 48 and 24 units predicted standardized affinity and three threshold indicators. We averaged the back-scaled regressions.",Candidate
+Composite kernel,"The kernel combined standardized site, pore and chemical distances with metal and fragment fingerprint similarities.",Candidate
+Four-model mean,"An equal-weight mean combined chemistry CatBoost at depth seven, Extra Trees, a four-seed network and a fixed kernel ridge model.",Separate comparator
+Residual corrections,"CatBoost or ridge regression estimated the residual of the four-model mean from inner predictions, their dispersion and the chemical descriptors.",Separate comparators
+Initial and specialist stacks,The initial stack used 44 candidates. The specialist stack added the six candidate rows above.,44 and 50 columns
+Tuned stack and selection,The tuned stack combined eight search winners. The selection rule retained only the winner with the lowest inner RMSE.,Separate comparators
+Expanded stack,The 50 specialist-stack columns and eight tuned columns entered the weight fit. Only the fitted positive weights contributed to a given fold.,Lowest source-fold RMSE

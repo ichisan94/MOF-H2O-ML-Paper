@@ -1,0 +1,11 @@
+Folds,Policy,Groups,Ln list,Other list,Ln recall,Other recall,Hits,Balanced
+Source,Unrestricted,77,83,4,61/68 (89.7%),1/19 (5.3%),62,47.5%
+Source,Proportional,84,9,78,9/68 (13.2%),9/19 (47.4%),18,30.3%
+Source,Minimum 20 other,80,67,20,58/68 (85.3%),3/19 (15.8%),61,50.5%
+Source,One per group,87,81,6,57/68 (83.8%),1/19 (5.3%),58,44.5%
+Source,Equal families,84,44,43,40/68 (58.8%),4/19 (21.1%),44,39.9%
+Component,Unrestricted,76,83,4,59/68 (86.8%),2/19 (10.5%),61,48.6%
+Component,Proportional,83,9,78,8/68 (11.8%),7/19 (36.8%),15,24.3%
+Component,Minimum 20 other,80,67,20,56/68 (82.4%),5/19 (26.3%),61,54.3%
+Component,One per group,87,78,9,54/68 (79.4%),4/19 (21.1%),58,50.2%
+Component,Equal families,84,44,43,40/68 (58.8%),6/19 (31.6%),46,45.2%

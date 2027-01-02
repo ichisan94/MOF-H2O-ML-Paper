@@ -1,4 +1,4 @@
 data.csv contains 2,145 matched records before target filtering. Drop rows missing H2O_log10_KH and retain source order. FEQSIF, GITPIK and IQOJEF lack this response.
 IDs_targets_splits.csv identifies the 2,142 retained rows by zero-based row number. Its split field gives fold1 through fold5 for the 1,726 development records and test for the 416 held-out records. The group field identifies the source group. The two response columns are H2O_log10_KH and CMoNet_hydrophilic (1 at or above −3). The original coefficient is in mmol g⁻¹ Pa⁻¹ at 298 K.
 features.csv has 64 descriptors per eligible row in the same order. The columns include 11 geometry fields, an open-metal-site flag, 42 metal indicators, nine fragment fractions and one missingness flag. Use run.py for exact definitions. Groups/groups.csv describes the 1,455 source groups. Groups/unions.txt preserves the connected-component labels.
-Source citations, limitations and provider terms are discussed in 04_Analysis_Files/Source/README.md. No coordinates are included.
+Source citations, limitations and provider terms are discussed in 04_Analysis_Files/source/README.md. No coordinates are included.

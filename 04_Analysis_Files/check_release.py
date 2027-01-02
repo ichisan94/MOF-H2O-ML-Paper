@@ -31,3 +31,10 @@ assert hits==[3,12,14]
 assert len(read('new/ties.csv'))==420
 assert len(read('new/ties_summary.csv'))==20
 print('Verified data alignment, descriptor count, group separation, benchmark size, primary hits and tie table sizes.')
+
+
+
+
+# Check the two follow-up assignments, including the reserve analysis.
+import runpy
+runpy.run_path('10_Regression/verify_results.py',run_name='__main__')

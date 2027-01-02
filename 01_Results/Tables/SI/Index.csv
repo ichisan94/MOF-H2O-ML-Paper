@@ -1,0 +1,104 @@
+File,Caption
+Table_01.csv,Table S1. Sample counts and distribution across evaluation folds.
+Table_02.csv,Table S2. Source groups and disagreement in the assigned binary endpoint.
+Table_03.csv,Table S3. Geometric descriptors and site flag.
+Table_04.csv,Table S4. First 21 metal indicators in file order.
+Table_05.csv,Table S5. Remaining 21 metal indicators.
+Table_06.csv,Table S6. MOFid fragment fractions and missingness.
+Table_07.csv,"Table S7. Linear, kernel, neural and unboosted tree regression settings."
+Table_08.csv,Table S8. Boosting configurations. The histogram labels denote three separate estimators.
+Table_09.csv,Table S9. Inner group searches minimizing mean squared error.
+Table_10.csv,Table S10. Metal strings with at least ten records.
+Table_11.csv,Table S11. Within-category OMS contrasts by metal string.
+Table_12.csv,Table S12. Within-category OMS contrasts by metal string and recorded net.
+Table_13.csv,Table S13. Apparent training regression results.
+Table_14.csv,Table S14. Pooled validation regression results.
+Table_15.csv,Table S15. Held-out test regression results.
+Table_16.csv,Table S16. Regression RMSE by held-out training fold.
+Table_17.csv,Table S17. Regression R² by held-out training fold.
+Table_18.csv,Table S18. Regression MAE by held-out training fold.
+Table_19.csv,Table S19. Apparent training direct classification results.
+Table_20.csv,Table S20. Pooled validation direct classification results.
+Table_21.csv,Table S21. Held-out test direct classification results.
+Table_22.csv,Table S22. Strongest and weakest 5% recovered at equal budgets.
+Table_23.csv,Table S23. Direct classifier AUC by held-out training fold.
+Table_24.csv,Table S24. Direct classifier MCC by held-out training fold.
+Table_25.csv,Table S25. Direct classifier Brier by held-out training fold.
+Table_26.csv,Table S26. Held-out class metrics at the specified cutoffs.
+Table_27.csv,Table S27. All nonempty combinations of the four feature blocks.
+Table_28.csv,Table S28. Permutation increase in RMSE for blocks and the 15 highest-ranked individual inputs.
+Table_29.csv,Table S29. Permutation loss of AUC for blocks and the 15 highest-ranked individual inputs.
+Table_30.csv,Table S30. Largest mean absolute SHAP contributions and signed subgroup means.
+Table_31.csv,"Table S31. CV performance after changing the CatBoost target, loss or inputs."
+Table_32.csv,"Table S32. Test performance after changing the CatBoost target, loss or inputs."
+Table_33.csv,Table S33. Learning curves using five training group permutations.
+Table_34.csv,Table S34. Training-label permutation controls on the original test groups.
+Table_35.csv,Table S35. Repeated grouped evaluations with the selected procedures.
+Table_36.csv,Table S36. Repeated retrieval counts for five learning choices.
+Table_37.csv,Table S37. Composition-matched expectations for the strongest 5%.
+Table_38.csv,Table S38. Lanthanide exclusion analyses.
+Table_39.csv,Table S39. Whole-population cross-validation using source groups.
+Table_40.csv,Table S40. Whole-population cross-validation using connected components.
+Table_41.csv,Table S41. Candidate retrieval after withholding a topology category.
+Table_42.csv,Table S42. Candidate retrieval after withholding an element category.
+Table_43.csv,Table S43. Year and site-status transfer under common budget fractions.
+Table_44.csv,Table S44. Error by chemical annotation and response range.
+Table_45.csv,Table S45. Paired group bootstrap percentile limits for the primary test comparison.
+Table_46.csv,Table S46. Changing the physical cutoff on the log coefficient scale.
+Table_47.csv,Table S47. Probability calibration against the hydrophilicity label.
+Table_48.csv,Table S48. Probability bins for uncalibrated Extra Trees.
+Table_49.csv,Table S49. Probability bins for logistic mapping of CatBoost regression.
+Table_50.csv,Table S50. Cost-sensitive decisions from CatBoost regression.
+Table_51.csv,Table S51. Prediction band coverage and half-widths on the log scale.
+Table_52.csv,Table S52. Median outcomes in 500 perturbations at each noise scale.
+Table_53.csv,Table S53. Strong binders selected using the affinity score.
+Table_54.csv,Table S54. Strong binders selected using one record per group.
+Table_55.csv,Table S55. Strong binders selected using the class score.
+Table_56.csv,Table S56. Weak binders selected using the affinity score.
+Table_57.csv,Table S57. Weak binders selected using one record per group.
+Table_58.csv,Table S58. Weak binders selected using the class score.
+Table_59.csv,Table S59. Inspection counts needed for specified fractions of each reference set.
+Table_60.csv,Table S60. Highest reference coefficients.
+Table_61.csv,Table S61. Highest regression scores.
+Table_62.csv,Table S62. Lowest reference coefficients.
+Table_63.csv,Table S63. Lowest regression scores.
+Table_64.csv,Table S64. Largest absolute regression errors.
+Table_65.csv,Table S65. Missed positives furthest from the probability boundary.
+Table_66.csv,Table S66. False positives furthest from the probability boundary.
+Table_67.csv,Table S67. Comparison on identical test rows with and without pooling across site categories.
+Table_68.csv,Table S68. Hydrophilic fractions compared within categories containing both OMS states.
+Table_69.csv,Table S69. Leading regression configurations in order of pooled training-fold RMSE.
+Table_70.csv,Table S70. Direct classification results in order of training-fold MCC.
+Table_71.csv,Table S71. Smallest inspection budget reaching each fraction of the 21-member reference list.
+Table_72.csv,Table S72. Transfer to structures containing an element excluded from training.
+Table_73.csv,Table S73. Chronological and structural transfer comparisons.
+Table_74A.csv,"Table S74. Prediction intervals and coverage after candidate selection. Panel A. Interval radii, coverage and classification decisions."
+Table_74B.csv,Table S74. Prediction intervals and coverage after candidate selection. Panel B. Test rows covered by selection rule and calibration method.
+Table_75.csv,Table S75. Selected examples from the strong reference list and two weak-end diagnostic cases.
+Table_76.csv,Table S76. Extra Trees decisions under illustrative penalties for missed positives.
+Table_77.csv,Table S77. Paired primary-test differences and 95% group-bootstrap intervals.
+Table_78.csv,Table S78. Median recall at four budgets over 20 group partitions.
+Table_79.csv,Table S79. Element counts in the full and primary test populations.
+Table_80.csv,Table S80. Paired CatBoost holdouts by metal representation.
+Table_81.csv,Table S81. Sensitivity to shared offsets or larger errors on tagged rows.
+Table_82.csv,Table S82. Recall after exclusion of high-loading records.
+Table_83.csv,Table S83. Within-family recall from models trained on all chemistries.
+Table_84.csv,Table S84. Sensitivity of median strong-binder recall (%) to ties at four screening budgets.
+Table_85.csv,Table S85. Cumulative retrieval across the 20 additional group partitions.
+Table_86.csv,Table S86. Bayesian searches across five outer folds. Counts aggregate five independent searches per family.
+Table_87.csv,"Table S87. Specialized models, comparators and ensemble definitions."
+Table_88.csv,"Table S88. Pooled outer-fold results on 1,726 development frameworks. ΔR² uses the initial stack (R² = 0.6195) as reference."
+Table_89.csv,Table S89. Expanded ensemble performance on each outer assessment fold.
+Table_90.csv,Table S90. Signed error and contribution to total squared error by reference range.
+Table_91.csv,Table S91. Equal-size recovery in pooled development rankings.
+Table_92.csv,Table S92. Composition and recovery at 87 nominations.
+Table_93.csv,"Table S93. Sensitivity to grouping related structures in 1,129 connected components."
+Table_94.csv,Table S94. Chemical coverage across all 24 procedures on the source folds. Each list contains 87 nominations.
+Table_95.csv,Table S95. Expanded-stack nominations from each partition scheme against the same 87 reported leaders.
+Table_96.csv,Table S96. Expanded-stack outer errors and reference distributions on the original development folds.
+Table_97.csv,"Table S97. Fixed settings and common source folds. Each block reports R², RMSE and hits among 87 nominations."
+Table_98.csv,Table S98. Effect of changing the squared-weight penalty while holding the 58 inner and outer candidate columns fixed.
+Table_99.csv,Table S99. Expanded stack by validation scheme. Reference and nomination lists use the upper 5% within each fold.
+Table_100.csv,Table S100. All procedures ordered by component-fold RMSE. Only the source R² column uses the original assignment.
+Table_101.csv,Table S101. Unrestricted nominations within the global top 87 and retrieval at equal nonlanthanide budgets.
+Table_102.csv,Table S102. Study archives and file checksums. Dates refer to the saved copies in UTC.

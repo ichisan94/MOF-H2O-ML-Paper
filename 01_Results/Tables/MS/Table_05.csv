@@ -1,0 +1,7 @@
+End,Size,Hits,Recall,95% interval,Extra Trees hits
+high,5,3,0.600,0.00 to 1.00,0
+high,21,14,0.667,0.39 to 0.77,3
+high,42,19,0.452,0.29 to 0.64,12
+low,5,0,0.000,0.00 to 0.00,0
+low,21,8,0.381,0.06 to 0.54,3
+low,42,13,0.310,0.16 to 0.56,7

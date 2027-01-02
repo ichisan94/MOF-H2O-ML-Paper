@@ -1,0 +1,7 @@
+Grouping,Model,Places,Hits,Precision,Top 5,Top 10,Top 20,Top 30
+Source,CatBoost,22,5,22.7%,2 (10.5%),4 (21.1%),5 (26.3%),5 (26.3%)
+Source,Initial stack,3,1,33.3%,1 (5.3%),1 (5.3%),4 (21.1%),4 (21.1%)
+Source,Expanded stack,4,1,25.0%,1 (5.3%),2 (10.5%),3 (15.8%),3 (15.8%)
+Component,CatBoost,20,4,20.0%,3 (15.8%),3 (15.8%),4 (21.1%),6 (31.6%)
+Component,Initial stack,3,2,66.7%,2 (10.5%),3 (15.8%),6 (31.6%),6 (31.6%)
+Component,Expanded stack,4,2,50.0%,2 (10.5%),4 (21.1%),5 (26.3%),5 (26.3%)

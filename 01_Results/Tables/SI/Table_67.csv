@@ -1,0 +1,5 @@
+OMS,Training,Fit,Test,Reg. R²,Reg. MAE,ET AUC,Reg. Hits
+0,pooled,1726,208,0.311,1.000,0.824,3
+0,restricted,809,208,0.242,1.004,0.807,3
+1,pooled,1726,208,0.501,1.219,0.875,8
+1,restricted,917,208,0.507,1.208,0.871,8

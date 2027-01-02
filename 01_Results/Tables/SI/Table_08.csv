@@ -1,0 +1,11 @@
+Model,Configuration
+SGB,"100 gradient boosting stages, depth three and a row fraction of 0.1."
+XGB,"100 histogram trees, depth eight, 128 bins, learning rate 0.1 and a column fraction of 0.7."
+DART,"XGB settings except depth seven, dropout rate 0.05 and skip probability 0.9."
+LGBM,"120 rounds and 63 leaves, default learning rate of 0.1."
+GOSS,Same settings with gradient-based one-side sampling.
+CatBoost,"150 rounds, depth nine, learning rate 0.1 and squared-error fitting."
+NGB,"100 natural gradient steps, learning rate 0.05 and normal distribution. Predictions use the conditional mean."
+LSBoost,Histogram gradient boosting with at most 21 leaves and 100 rounds.
+Boosted63,Histogram gradient boosting with at most 63 leaves and 100 rounds.
+PairBoost,"Histogram gradient boosting with depth two, four leaves and 100 rounds."

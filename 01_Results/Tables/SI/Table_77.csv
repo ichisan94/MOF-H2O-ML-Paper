@@ -1,0 +1,20 @@
+Comparator,Metric,Δ,2.5%,97.5%
+Hydrophilicity,Strong recall,0.524,0.211,0.667
+Hydrophilicity,Strong enrichment,10.376,4.098,13.222
+Hydrophilicity,Strong checks,−41,−63.025,7
+Hydrophilicity,Weak recall,0.190,−0.053,0.333
+Hydrophilicity,Weak enrichment,3.773,−1.036,6.458
+Hydrophilicity,Weak checks,−36,−101,24
+Hydrophilicity,Class AUC,−0.013,−0.042,0.019
+Upper 5%,Strong recall,0.095,−0.105,0.238
+Upper 5%,Strong enrichment,1.887,−2.039,4.740
+Upper 5%,Strong checks,5,−57,8
+Extra Trees,Strong recall,0.524,0.214,0.667
+Extra Trees,Strong enrichment,10.376,4.163,13.143
+Extra Trees,Strong checks,−56,−98,−4
+Extra Trees,Weak recall,0.238,−0.105,0.348
+Extra Trees,Weak enrichment,4.717,−2.033,6.721
+Extra Trees,Weak checks,−71,−121.025,14
+Extra Trees,Class AUC,−0.002,−0.036,0.035
+Upper vs. hydro,Strong recall,0.429,0.091,0.682
+Reg. vs. OM,Strong recall,0.095,−0.167,0.250

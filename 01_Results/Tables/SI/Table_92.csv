@@ -1,0 +1,4 @@
+Procedure,Groups,Ln selected,Tagged,Ln hits,Other hits,Total hits
+Original CatBoost,78,65 (74.7%),76,47/68 (69.1%),5/19 (26.3%),52
+Initial stack,76,84 (96.6%),79,61/68 (89.7%),1/19 (5.3%),62
+Expanded stack,77,83 (95.4%),79,61/68 (89.7%),1/19 (5.3%),62

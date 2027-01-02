@@ -1,0 +1,9 @@
+Quantity,2.5%,97.5%
+R²,0.353,0.544
+RMSE,1.313,1.739
+MAE,0.904,1.323
+"MCC, classifier",0.433,0.645
+"MCC, regression",0.423,0.643
+MCC difference,−0.089,0.095
+"AUC, classifier",0.803,0.914
+"AUC, regression",0.801,0.910

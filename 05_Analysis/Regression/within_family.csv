@@ -1,0 +1,31 @@
+Grouping,Model,Rule,Places,Hits,Precision_pct,Recall_pct
+Source,CatBoost,Global,22,5,22.727272727272727,26.31578947368421
+Source,CatBoost,Matched,5,2,40.0,10.526315789473685
+Source,CatBoost,Matched,10,4,40.0,21.05263157894737
+Source,CatBoost,Matched,20,5,25.0,26.31578947368421
+Source,CatBoost,Matched,30,5,16.666666666666668,26.31578947368421
+Source,Initial stack,Global,3,1,33.333333333333336,5.2631578947368425
+Source,Initial stack,Matched,5,1,20.0,5.2631578947368425
+Source,Initial stack,Matched,10,1,10.0,5.2631578947368425
+Source,Initial stack,Matched,20,4,20.0,21.05263157894737
+Source,Initial stack,Matched,30,4,13.333333333333334,21.05263157894737
+Source,Expanded stack,Global,4,1,25.0,5.2631578947368425
+Source,Expanded stack,Matched,5,1,20.0,5.2631578947368425
+Source,Expanded stack,Matched,10,2,20.0,10.526315789473685
+Source,Expanded stack,Matched,20,3,15.0,15.789473684210526
+Source,Expanded stack,Matched,30,3,10.0,15.789473684210526
+Component,CatBoost,Global,20,4,20.0,21.05263157894737
+Component,CatBoost,Matched,5,3,60.0,15.789473684210526
+Component,CatBoost,Matched,10,3,30.0,15.789473684210526
+Component,CatBoost,Matched,20,4,20.0,21.05263157894737
+Component,CatBoost,Matched,30,6,20.0,31.57894736842105
+Component,Initial stack,Global,3,2,66.66666666666667,10.526315789473685
+Component,Initial stack,Matched,5,2,40.0,10.526315789473685
+Component,Initial stack,Matched,10,3,30.0,15.789473684210526
+Component,Initial stack,Matched,20,6,30.0,31.57894736842105
+Component,Initial stack,Matched,30,6,20.0,31.57894736842105
+Component,Expanded stack,Global,4,2,50.0,10.526315789473685
+Component,Expanded stack,Matched,5,2,40.0,10.526315789473685
+Component,Expanded stack,Matched,10,4,40.0,21.05263157894737
+Component,Expanded stack,Matched,20,5,25.0,26.31578947368421
+Component,Expanded stack,Matched,30,5,16.666666666666668,26.31578947368421

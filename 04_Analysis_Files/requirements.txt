@@ -1,0 +1,15 @@
+Pillow
+ase==3.30.0
+catboost==1.2.10
+joblib==1.5.3
+lightgbm==4.7.0
+matplotlib==3.10.8
+ngboost==0.7.1
+numpy==2.3.5
+optuna==5.1.0
+pandas==2.2.3
+rdkit==2026.9.3
+reportlab
+scikit-learn==1.8.0
+scipy==1.17.0
+xgboost-cpu==3.5.0

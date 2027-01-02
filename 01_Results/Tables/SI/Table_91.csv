@@ -1,0 +1,4 @@
+Procedure,1%,2%,5%,10%
+Original CatBoost,4/18,13/35,52/87,102/173
+Initial stack,9/18,25/35,62/87,108/173
+Expanded stack,8/18,23/35,62/87,108/173

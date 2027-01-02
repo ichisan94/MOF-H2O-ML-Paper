@@ -1,4 +1,4 @@
-# Learning targets and chemical coverage in screening metal–organic frameworks for strong water binding
+# Improved prediction of water affinity can narrow chemical coverage in metal–organic framework screening
 
 ## Reproduction
 
@@ -37,7 +37,7 @@ The three records without numerical coefficients are FEQSIF, GITPIK and IQOJEF. 
 - stats/alt0.csv through alt4.csv contain held-out training predictions for alternative CatBoost settings. alt5.csv contains test predictions. The taillow score estimates membership in the lower tail. Its sign is reversed for common ascending affinity comparisons in the summary.
 - matched contains 20 additional group shuffles numbered 0 through 19, the primary split numbered 20, a lanthanide holdout numbered 21 and the nonlanthanide restriction numbered 22. The lan field denotes any La through Lu indicator. stats/family.csv gives the expected number of hits for random draws matching the observed lanthanide composition. This control was devised after the initial rankings were observed.
 - stats/within.csv compares fits restricted to the corresponding site class with pooled training on the same primary test rows.
-- figures contains 47 PNG files including the graphical abstract. Tables in the manuscript and supplement are drawn from the supplied CSV outputs. Standalone Word files are distributed separately.
+- figures contains 55 PNG files including the graphical abstract. Tables in the manuscript and supplement are drawn from the supplied CSV outputs. Standalone Word files are distributed separately.
 
 ## Interpretation
 
@@ -71,7 +71,7 @@ The new folder holds the added results. Run report.py again to print the primary
 - repeats.csv contains recall fractions. The s column uses the matched file index and f is the evaluation fraction. Reg, Hyd, Upper and OM denote regression, hydrophilicity, upper-tail classification and metal plus OMS regression. Weak and Lower refer to weak-end ranking by regression and lower-tail probability. NR, NH and NU use the three objectives after lanthanide removal. Ln is expected recall for a lanthanide-first random rule.
 - selection.csv reports pooled development criteria. paired.csv contains primary differences. shifts.csv reports medians and percentile ranges. prevalence.csv, elements.csv and interactions.csv describe chemical coverage, holdouts and mean absolute pair contributions.
 - The group resampling and perturbation stream starts at seed 130. Run paired.py as a unit to preserve the sequence.
-- Main Figures 1 to 8 use flow, family, parity, loading, blocks, budget, top and bands. Supplementary Figures S1 to S15 use loss, null, metal, cost, noise, population, chem, roc, cutoff, ranking, shap, learn, repeat, cal and miss. The graphical abstract is available as figures/abstract.png and figures/abstract.pdf. Each circle follows predicted rank from left to right in new/primary_ranks.csv. The pore illustration is schematic.
+- Main Figures 1 to 8 use flow, family, parity, loading, blocks, budget, top and bands. Supplementary Figures S1 to S15 use loss, null, metal, cost, noise, population, chem, roc, cutoff, ranking, shap, learn, repeat, cal and miss. The graphical abstract is available as figures/abstract.png and figures/abstract.pdf. The allocation diagram compares 87 places under connected-component grouping. The SVG can be rendered by graphical.py with Inkscape. For Figures 1 and 9 to 11 see 10_Regression/README.md.
 
 ## Population restriction and tied scores
 
